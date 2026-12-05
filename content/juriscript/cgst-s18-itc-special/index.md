@@ -1,0 +1,72 @@
+---
+title: "Section 18: Availability of Credit in Special Circumstances"
+date: 2025-12-05
+summary: "Part 5 of the CGST Act: Important Sections series. ITC on entry into the scheme, transfer of credit on a change in constitution, and paying back on exit — including the two-State transfer puzzle from Umicore and Alstom."
+law_tags: ["cgst-series", "taxation"]
+status: "complete"
+draft: false
+---
+
+If Section 16 lays down the ordinary road to ITC, Section 18 deals with its detours. The ordinary rule is simple enough: a registered person takes credit invoice by invoice, as and when goods or services are received in the course or furtherance of business. Yet, a business does not always stand still in the position that this rule assumes. It may register for the first time while already holding stock, it may move into or out of the composition scheme, its supplies may turn from exempt to taxable or the other way round, it may be merged into another entity, or it may sell off a machine on which it has already claimed credit. In each of these situations, the ordinary rule either gives too little or takes back too little, and Section 18 steps in to correct it. The section thus deals with three questions,
+
+(a) When can credit be taken on goods that were already with the person before it entered the regular scheme of tax?
+
+(b) What happens to the credit in the ledger when the business itself changes hands or form?
+
+(c) What must be paid back when the person leaves the regular scheme, or when goods on which credit was taken leave the business?
+
+## The statutory text
+
+> **(1)** Subject to such conditions and restrictions as may be prescribed, a person who has applied for registration within thirty days from the date on which he becomes liable to registration shall be entitled to take credit of input tax in respect of inputs held in stock on the day immediately preceding the date from which he becomes liable to pay tax; and similar entitlements arise for voluntary registrants, persons ceasing to pay tax under section 10, and persons whose exempt supply becomes taxable, with capital goods credit reduced by prescribed percentage points.
+>
+> **(2)** A registered person shall not be entitled to take input tax credit under sub-section (1) in respect of any supply of goods or services or both to him after the expiry of one year from the date of issue of tax invoice relating to such supply.
+>
+> **(3)** Where there is a change in the constitution of a registered person on account of sale, merger, demerger, amalgamation, lease or transfer of the business with the specific provisions for transfer of liabilities, the said registered person shall be allowed to transfer the input tax credit which remains unutilised in his electronic credit ledger to such sold, merged, demerged, amalgamated, leased or transferred business in such manner as may be prescribed.
+>
+> **(4)** Where any registered person who has availed of input tax credit opts to pay tax under section 10 or, where the goods or services or both supplied by him become wholly exempt, he shall pay an amount equivalent to the credit of input tax in respect of inputs held in stock and capital goods, reduced by such percentage points as may be prescribed, on the day immediately preceding the date of exercising of such option or the date of such exemption; the balance of input tax credit, if any, lying in his electronic credit ledger shall lapse.
+>
+> **(5)** The amount of credit under sub-section (1) and the amount payable under sub-section (4) shall be calculated in such manner as may be prescribed.
+>
+> **(6)** In case of supply of capital goods or plant and machinery, on which input tax credit has been taken, the registered person shall pay an amount equal to the input tax credit taken on the said capital goods or plant and machinery reduced by such percentage points as may be prescribed or the tax on the transaction value of such capital goods or plant and machinery determined under section 15, whichever is higher.
+
+## Credit on entry into the scheme
+
+Clauses (1) and (2) answer question (a), clause (3) answers question (b), and clauses (4) and (6) answer question (c), with clause (5) leaving the arithmetic to Rules 40 to 44 of the CGST Rules, 2017. The logic of clause (1) is best seen through the four situations it lists. A person who applies for registration within thirty days of becoming liable, or who registers voluntarily under Section 25(3), may take credit on inputs held in stock, and on inputs contained in semi-finished or finished goods, as on the day before its liability arose or its registration was granted. A person who stops paying tax under the composition scheme of Section 10, and a person whose exempt supply becomes taxable, may additionally take credit on capital goods, reduced by the percentage points prescribed under Rule 40, that is, five percentage points for every quarter or part thereof from the date of the invoice. The difference is worth noticing. A newly registered person gets no credit on its capital goods at all, while a person coming out of composition or out of an exemption does. The reason, perhaps, is that the latter two were already within the tax net and merely outside its credit chain, while the former was never within it. Clause (2) then places an outer limit on all four situations, refusing credit on any supply whose invoice is more than a year old, so that the section can never become a route to credit on old stock of indefinite age.
+
+## Paying back on exit
+
+Clauses (4) and (6) work in the opposite direction. Where a registered person opts into the composition scheme, or where its supplies become wholly exempt, it must pay back an amount equal to the credit on its stock and capital goods, and whatever credit remains in its ledger after that simply lapses. The proviso to clause (4) is perhaps the sharpest line in the section, for it takes away credit that was validly taken and never misused, only because the person has moved into a position in which credit has no place. Clause (6) deals with the sale of capital goods or plant and machinery on which credit was taken, requiring the registered person to pay the higher of the credit taken, reduced by the prescribed percentage points, and the tax on the transaction value under Section 15. The rule ensures that the government recovers at least what it gave away as credit, even where the asset is sold for a throwaway price.
+
+## Clause (3) and the transfer of credit
+
+Clause (3) is where the section has found its way into the courts. It allows a registered person whose constitution changes on account of sale, merger, demerger, amalgamation, lease or transfer of the business, with specific provisions for the transfer of liabilities, to transfer the credit lying unutilised in its electronic credit ledger to the transferee, in the manner prescribed under Rule 41, that is, through Form GST ITC-02. The provision is short, and that shortness has proved to be its most litigated feature, for the courts have repeatedly had to decide what it does not say.
+
+An example of such a case might be ***Umicore Autocat India Private Limited Versus Union of India & Ors.,*** **2025 (7) TMI 1188 - BOMBAY HIGH COURT**. The transferor, registered in Goa, had been amalgamated into the petitioner, registered in Maharashtra, under a scheme sanctioned by the National Company Law Tribunal. When the petitioner sought to move the transferor's unutilised credit through Form GST ITC-02, the common portal refused, permitting such a transfer only between registrations in the same State. The revenue defended the portal, arguing that registrations in different States are distinct persons under Section 25(4), and that the transferee ought first to have taken a registration in Goa. The question which the Hon'ble High Court of Bombay at Goa dealt with was whether Section 18(3) carries any such geographical condition. The Court found that neither Section 18(3) nor Rule 41 says anything about the State in which the transferor and transferee are registered, and that it could not read into the provision words the legislature had not used. Since the Central and integrated components of the credit caused no loss to the Union in whichever State they were used, and the petitioner had given up its claim to the State component, the Court directed a manual transfer of the CGST and IGST credit, and asked the GST Council and the GSTN to update the portal for such cases.
+
+## Splitting the credit: Alstom
+
+Yet, the same clause was read in quite a different spirit, and against the taxpayer, in ***M/s Alstom Transport India Limited Versus Additional Commissioner, CGST and Central Excise (Appeals) & Ors.,*** **Special Civil Application No. 11025 of 2025, decided on 23 January 2026 - GUJARAT HIGH COURT**. There, Alstom Rail Transportation India Pvt. Ltd. (ARTIPL) and two other group entities had been amalgamated into the petitioner by an order of the National Company Law Tribunal dated 10 August 2023. ARTIPL transferred about ₹192.88 crores of its unutilised credit to the petitioner through Form GST ITC-02, but kept back about ₹49.14 crores in its own ledger, against which it sought refunds for exports made in April 2023. The question before the Hon'ble High Court of Gujarat was whether an amalgamating company could split its credit in this manner, transferring a part and claiming a refund of the rest. The Court held that it could not. Section 18(3) read with Rule 41, it found, forms a complete code for the treatment of credit on amalgamation, and the entire unutilised balance must travel to the transferee. The petitioner has since approached the Hon'ble Supreme Court, which has issued notice on its Special Leave Petition.
+
+## Two sides of a short provision
+
+Read together, the two judgments show the two sides of a short provision. In Umicore, the Court refused to let the portal add a condition that the statute did not contain, while in Alstom, the Court refused to let the taxpayer take an option that the statute did not give. Both, in a sense, applied the same discipline of reading Section 18(3) as it is written, and yet one ended in the taxpayer's favour and the other against it. Thus, Section 18, while appearing to be a list of special cases, is really the provision that makes ITC follow a business through the changes in its life, and as the above cases show, the credit can follow only as far as the words of the section allow it to go.
+
+## Questions to Consider
+
+***(i) Can credit that was validly taken be made to lapse merely because the person's supplies become exempt, and does it matter whether the lapse is enacted by Parliament or by delegated legislation?***
+
+The proviso to clause (4), as noted above, makes whatever balance remains in the ledger lapse once the required amount has been paid. The question of whether credit can lapse at all has a long history. Under the MODVAT scheme, the Hon'ble Supreme Court in ***Eicher Motors Ltd. v. Union of India*** (1999) struck down Rule 57F(4A) of the Central Excise Rules, 1944, which had lapsed the credit lying unutilised with manufacturers of tractors and motor vehicles, holding that the right to the credit had become absolute once the inputs were used in manufacture, and could not be taken away by a rule. Under GST, the same principle has been invoked against delegated legislation. In ***Shabnam Petrofils Pvt. Ltd. Versus Union of India,*** **2019 (8) TMI 159 - GUJARAT HIGH COURT**, a notification providing that credit accumulated on account of the inverted duty structure in certain textile goods would lapse was struck down, on the ground that no power to lapse credit could be inferred from the refund provision in Section 54(3).
+
+The question becomes harder where the lapse is written into the Act itself, as it is in clause (4), and the question is far from academic. With effect from 22 September 2025, individual life and health insurance policies were exempted from GST altogether, and insurers were told that the credit they had accumulated until then could be used only to discharge their liability on supplies made up to 21 September 2025, a change which, the industry has argued, turns credits legitimately earned on taxable supplies into a cost.
+
+Clause (4) would likely survive a challenge. The better explanation is that credit is given for a purpose, namely to avoid tax on tax in a continuing chain, and clause (4) withdraws it only when the chain itself comes to an end, because the person will no longer charge tax on anything it supplies. The lapse is then less a confiscation than the credit running out of its purpose. After Bhandari Scrap Traders, Eicher Motors survives as a limit on what the Government may do by notification, while clause (4) shows that what Parliament takes away openly, and for a reason connected to the credit itself, it is free to take.
+
+***(ii) When a business changes hands, does its unutilised credit belong to the business, or to the registration under which it was earned?***
+
+The two cases discussed above, Umicore and Alstom, may be read as answering this question in the same direction, though with opposite results. In Umicore, the Hon'ble High Court of Bombay at Goa allowed credit to follow a business from a registration in Goa into one in Maharashtra, though only as to its central and integrated components. In Alstom, the Hon'ble High Court of Gujarat refused to let an amalgamating company keep part of its credit behind for a refund, holding that the whole of it had to travel to the transferee. Both decisions, in their own way, treat the credit as an attribute of the business, which goes wherever the business goes.
+
+The answer, it is suggested, is a divided one. The central and integrated components belong to the business, for they belong to the Union, which receives them wherever the business is registered, and Umicore and Emerson are right to let them travel. The State component, however, remains tied to the State that collected it, and its transfer to another State should await either a mechanism to settle it between the States or an express provision. Section 18(3), in that sense, answers to two masters, the business that earned the credit and the States that funded it, and a transfer that respects only one of them is likely to be undone by the other.
+
+---
+
+*Next in the series: Sections 22–25, Registration*

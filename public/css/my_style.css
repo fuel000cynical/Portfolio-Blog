@@ -43,3 +43,103 @@ p, li, .bio, .main-content, .serif {
 .card p, .card-text, .card-title {
     text-align: left;
 }
+
+/* ---- Juriscript single: index + statute header ---- */
+
+.juriscript-toc-label {
+    font-size: 0.7rem;
+    font-family: var(--headings);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--grey);
+    margin-bottom: 0.5rem;
+}
+
+.juriscript-toc-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.juriscript-toc-list li {
+    margin-bottom: 0.2rem;
+}
+
+.juriscript-toc-item {
+    display: block;
+    font-size: 0.8rem;
+    font-family: var(--headings);
+    color: var(--dark);
+    text-decoration: none;
+    line-height: 1.4;
+    padding: 0.1rem 0;
+}
+
+.juriscript-toc-sub {
+    display: block;
+    font-size: 0.75rem;
+    font-family: var(--headings);
+    color: var(--grey);
+    text-decoration: none;
+    padding: 0.1rem 0 0.1rem 0.75rem;
+    line-height: 1.4;
+}
+
+.juriscript-toc-item:hover,
+.juriscript-toc-sub:hover {
+    color: var(--blue, #0A94C8);
+    text-decoration: none;
+}
+
+/* Statute panel */
+.statute-block {
+    border: 1px solid rgba(0,0,0,0.08);
+    border-radius: 4px;
+    background: var(--offwhite, #fafafa);
+}
+
+.statute-summary {
+    cursor: pointer;
+    padding: 0.5rem 0.75rem;
+    font-size: 0.75rem;
+    font-family: var(--headings);
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--blue, #0A94C8);
+    list-style: none;
+    user-select: none;
+}
+.statute-summary::-webkit-details-marker { display: none; }
+.statute-summary::before { content: '▸ '; }
+details[open] .statute-summary::before { content: '▾ '; }
+
+.statute-content {
+    max-height: 320px;
+    overflow-y: auto;
+    padding: 0 0.75rem 0.75rem;
+    font-size: 0.92rem;
+}
+
+.statute-content blockquote {
+    border-left: 2px solid var(--blue, #0A94C8);
+    padding: 0.4rem 0.75rem;
+    margin: 0.5rem 0;
+    color: var(--grey);
+}
+
+/* Juriscript prev/next nav */
+.juriscript-nav {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-decoration: none;
+    color: var(--grey);
+    font-size: 0.85rem;
+    font-family: var(--headings);
+}
+.juriscript-nav:hover { color: var(--blue, #0A94C8); text-decoration: none; }
+.juriscript-nav-arrow { font-size: 1.1rem; flex-shrink: 0; }
+.juriscript-nav-next { justify-content: flex-end; }
+.juriscript-nav-label { line-height: 1.3; }

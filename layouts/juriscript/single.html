@@ -1,0 +1,128 @@
+{{ define "main" }}
+
+<div class="container" style="max-width: 860px;">
+    <div class="py-4 rounded-3">
+        <div class="container-fluid py-2">
+            <h1 class="fs-3 fw-bold mb-3">{{ .Title }}</h1>
+        </div>
+        {{ with .Summary }}
+        <p class="fs-5 fst-italic serif">{{ . }}</p>
+        {{ end }}
+    </div>
+    <div class="row justify-content-center mb-4">
+        <div class="col-12">
+            <p class="card-date m-0">
+                {{ $dateFormat := .Site.Params.dateFormat | default "Jan 2, 2006" }}
+                {{ with .Date }}{{ .Format $dateFormat }}{{ end }}
+            </p>
+            <hr class="dropdown-divider">
+            <div class="row justify-content-between">
+                <div class="col-sm-4">{{ partial "status.html" . }}</div>
+                <div class="col-sm-8" style="text-align: right;">
+                    {{ with .Params.law_tags }}{{ range . }}<span class="badge tag-badge">{{ . }}</span>{{ end }}{{ end }}
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Index + Statute two-column header -->
+    <div class="row juriscript-header mb-5 g-4">
+        <div class="col-md-4">
+            <div class="juriscript-toc-label">In this entry</div>
+            <nav class="juriscript-toc" id="juriscript-toc">
+                <!-- populated by JS -->
+            </nav>
+        </div>
+        <div class="col-md-8">
+            <details class="statute-block" open id="statute-details">
+                <summary class="statute-summary">Statutory Text</summary>
+                <div class="statute-content" id="statute-content">
+                    <!-- blockquotes moved here by JS -->
+                </div>
+            </details>
+        </div>
+    </div>
+
+    <!-- Main content -->
+    <div class="container-fluid py-2">
+        <div class="serif main-content" id="juriscript-content">
+            {{ .Content | safeHTML }}
+        </div>
+    </div>
+
+    <!-- Prev / Next navigation -->
+    <div class="row justify-content-between mt-5 pt-4 border-top">
+        <div class="col-6">
+            {{ with .PrevInSection }}
+            <a href="{{ .Permalink }}" class="juriscript-nav juriscript-nav-prev">
+                <span class="juriscript-nav-arrow">←</span>
+                <span class="juriscript-nav-label">{{ .Title }}</span>
+            </a>
+            {{ end }}
+        </div>
+        <div class="col-6 text-end">
+            {{ with .NextInSection }}
+            <a href="{{ .Permalink }}" class="juriscript-nav juriscript-nav-next">
+                <span class="juriscript-nav-label">{{ .Title }}</span>
+                <span class="juriscript-nav-arrow">→</span>
+            </a>
+            {{ end }}
+        </div>
+    </div>
+</div>
+
+<script>
+(function() {
+    var content = document.getElementById('juriscript-content');
+    var statuteContent = document.getElementById('statute-content');
+    var tocContainer = document.getElementById('juriscript-toc');
+    if (!content) return;
+
+    // --- Move all blockquotes into the statute panel ---
+    if (statuteContent) {
+        // Also remove any h2 labelled "The statutory text"
+        var allH2 = content.querySelectorAll('h2');
+        allH2.forEach(function(h) {
+            if (/statutory\s+text/i.test(h.textContent)) {
+                // move following blockquotes if adjacent, then remove heading
+                var next = h.nextElementSibling;
+                while (next && next.tagName === 'BLOCKQUOTE') {
+                    var after = next.nextElementSibling;
+                    statuteContent.appendChild(next);
+                    next = after;
+                }
+                h.remove();
+            }
+        });
+        // Catch any remaining blockquotes anywhere in content
+        var remaining = content.querySelectorAll('blockquote');
+        remaining.forEach(function(bq) {
+            statuteContent.appendChild(bq);
+        });
+        // If nothing ended up in the statute panel, hide the details element
+        if (!statuteContent.children.length) {
+            var det = document.getElementById('statute-details');
+            if (det) det.style.display = 'none';
+        }
+    }
+
+    // --- Build TOC from h2/h3 in content ---
+    if (tocContainer) {
+        var headings = content.querySelectorAll('h2, h3');
+        var ul = document.createElement('ul');
+        ul.className = 'juriscript-toc-list';
+        headings.forEach(function(h) {
+            var li = document.createElement('li');
+            var a = document.createElement('a');
+            a.href = '#' + h.id;
+            a.textContent = h.textContent.replace(/^#+\s*/, '');
+            a.className = h.tagName === 'H3' ? 'juriscript-toc-sub' : 'juriscript-toc-item';
+            li.appendChild(a);
+            ul.appendChild(li);
+        });
+        tocContainer.appendChild(ul);
+    }
+})();
+</script>
+
+{{ end }}

@@ -7,8 +7,22 @@
     <generator>Hugo</generator>
     <language>en-us</language>
     <copyright>Soham Gupta ©</copyright>
-    <lastBuildDate>Thu, 13 Aug 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 02 Oct 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/garden_tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Competition</title>
+      <link>http://localhost:1313/garden_tags/competition/</link>
+      <pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/garden_tags/competition/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Music</title>
+      <link>http://localhost:1313/garden_tags/music/</link>
+      <pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/garden_tags/music/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Journal</title>
       <link>http://localhost:1313/garden_tags/journal/</link>
@@ -35,13 +49,6 @@
       <link>http://localhost:1313/garden_tags/award/</link>
       <pubDate>Wed, 25 Mar 2026 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/garden_tags/award/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Competition</title>
-      <link>http://localhost:1313/garden_tags/competition/</link>
-      <pubDate>Wed, 25 Mar 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/garden_tags/competition/</guid>
       <description></description>
     </item>
     <item>
@@ -77,13 +84,6 @@
       <link>http://localhost:1313/garden_tags/hackathon/</link>
       <pubDate>Wed, 11 Jun 2025 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/garden_tags/hackathon/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Music</title>
-      <link>http://localhost:1313/garden_tags/music/</link>
-      <pubDate>Fri, 01 Mar 2024 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/garden_tags/music/</guid>
       <description></description>
     </item>
   </channel>

@@ -4,7 +4,12 @@
 var $blogposts = $('#blogposts');
 $blogposts.css('visibility', 'hidden');
 $(window).on('load', function() {
-    $blogposts.isotope({itemSelector : '.col'});
+    $blogposts.isotope({
+        itemSelector: '.col',
+        getSortData: { date: '[data-date] parseInt' },
+        sortBy: 'date',
+        sortAscending: false
+    });
     $blogposts.css('visibility', 'visible');
 });
 var $checkboxes = $('#filters input');
@@ -17,7 +22,7 @@ $checkboxes.change( function() {
       }
     });
     var filterValue = inclusives.length ? inclusives.join(', ') : '*';
-    $blogposts.isotope({ filter: filterValue })
+    $blogposts.isotope({ filter: filterValue, sortBy: 'date', sortAscending: false })
 });
 
 // Solution working for a single button checked at a time

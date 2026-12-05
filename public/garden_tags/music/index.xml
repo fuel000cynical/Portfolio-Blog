@@ -7,8 +7,22 @@
     <generator>Hugo</generator>
     <language>en-us</language>
     <copyright>Soham Gupta ©</copyright>
-    <lastBuildDate>Fri, 01 Mar 2024 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 02 Oct 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/garden_tags/music/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>1st Place, Symphony 65</title>
+      <link>http://localhost:1313/certificates/symphony-65/</link>
+      <pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/certificates/symphony-65/</guid>
+      <description>1st place in Symphony 65, the solo/group singing competition at NH-65, the cultural fest of National Law University, Jodhpur.</description>
+    </item>
+    <item>
+      <title>2nd Place, Battle of Bands</title>
+      <link>http://localhost:1313/certificates/battle-of-bands/</link>
+      <pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/certificates/battle-of-bands/</guid>
+      <description>2nd place in Battle of Bands at NH-65, the cultural fest of National Law University, Jodhpur.</description>
+    </item>
     <item>
       <title>Grade 2 Rock and Pop Guitar with Merit, Trinity College London</title>
       <link>http://localhost:1313/certificates/trinity-guitar/</link>

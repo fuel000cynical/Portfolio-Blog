@@ -2,7 +2,7 @@
 {{ range .Params.law_tags }}
     {{ $.Scratch.Add "law_tags_list" ( . | printf " js-iso-%s") }}
 {{ end }}
-<div class='col {{ $.Scratch.Get "law_tags_list" }}'>
+<div class='col {{ $.Scratch.Get "law_tags_list" }}' data-date="{{ .Date.Unix }}">
     <div class="card top-highlight">
         <div class="card-body">
             {{ if .Summary }} 

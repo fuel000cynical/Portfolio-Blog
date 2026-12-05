@@ -30,8 +30,9 @@
 				{{ end }}
 			</div>
 			{{ with .Site.GetPage "section" "publications" }}
+			{{ $pubMore := sub (len (where site.RegularPages "Section" "publications")) 2 }}
 			<div class="d-flex flex-row-reverse">
-				<a href="{{ .RelPermalink }}" role="button" class="btn btn-sm see-all">See all</a>
+				<a href="{{ .RelPermalink }}" role="button" class="btn btn-sm see-all">See all{{ if gt $pubMore 0 }} ({{ $pubMore }} more){{ end }}</a>
 			</div>
 			{{ end }}
 		</div>
@@ -48,8 +49,9 @@
 				{{ end }}
 			</div>
 			{{ with .Site.GetPage "section" "juriscript" }}
+			{{ $jurMore := sub (len (where site.RegularPages "Section" "juriscript")) 3 }}
 			<div class="d-flex flex-row-reverse">
-				<a href="{{ .RelPermalink }}" role="button" class="btn btn-sm see-all">See all articles</a>
+				<a href="{{ .RelPermalink }}" role="button" class="btn btn-sm see-all">See all{{ if gt $jurMore 0 }} ({{ $jurMore }} more){{ end }}</a>
 			</div>
 			{{ end }}
 		</div>
@@ -70,8 +72,9 @@
 				{{ end }}
 			</div>
 			{{ with .Site.GetPage "section" "NeuroMech" }}
+			{{ $nmMore := sub (len (where site.RegularPages "Section" "neuromech")) 3 }}
 			<div class="d-flex flex-row-reverse">
-				<a href="{{ .RelPermalink }}" role="button" class="btn btn-sm see-all">See all articles</a>
+				<a href="{{ .RelPermalink }}" role="button" class="btn btn-sm see-all">See all{{ if gt $nmMore 0 }} ({{ $nmMore }} more){{ end }}</a>
 			</div>
 			{{ end }}
 		</div>
@@ -88,8 +91,10 @@
 				{{ end }}
 			</div>
 			{{ with .Site.GetPage "section" "certificates" }}
+			{{ $certFeatured := len (where (where site.RegularPages "Section" "certificates") ".Params.featured" true) }}
+			{{ $certMore := sub (len (where site.RegularPages "Section" "certificates")) $certFeatured }}
 			<div class="d-flex flex-row-reverse">
-				<a href="{{ .RelPermalink }}" role="button" class="btn btn-sm see-all">See all certificates</a>
+				<a href="{{ .RelPermalink }}" role="button" class="btn btn-sm see-all">See all{{ if gt $certMore 0 }} ({{ $certMore }} more){{ end }}</a>
 			</div>
 			{{ end }}
 		</div>
@@ -110,8 +115,9 @@
 				{{ end }}
 			</div>
 			{{ with .Site.GetPage "section" "art" }}
+			{{ $artMore := sub (len (where site.RegularPages "Section" "art")) 4 }}
 			<div class="d-flex flex-row-reverse">
-				<a href="{{ .RelPermalink }}" role="button" class="btn btn-sm see-all">See all articles</a>
+				<a href="{{ .RelPermalink }}" role="button" class="btn btn-sm see-all">See all{{ if gt $artMore 0 }} ({{ $artMore }} more){{ end }}</a>
 			</div>
 			{{ end }}
 		</div>
@@ -134,8 +140,9 @@
 				{{ end }}
 			</div>
 			{{ with .Site.GetPage "section" "projects" }}
+			{{ $projMore := sub (len (where site.RegularPages "Section" "projects")) 4 }}
 			<div class="d-flex flex-row-reverse">
-				<a href="{{ .RelPermalink }}" role="button" class="btn btn-sm see-all">See all projects</a>
+				<a href="{{ .RelPermalink }}" role="button" class="btn btn-sm see-all">See all{{ if gt $projMore 0 }} ({{ $projMore }} more){{ end }}</a>
 			</div>
 			{{ end }}
 		</div>

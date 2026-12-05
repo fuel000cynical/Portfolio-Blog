@@ -7,8 +7,22 @@
     <generator>Hugo</generator>
     <language>en-us</language>
     <copyright>Soham Gupta ©</copyright>
-    <lastBuildDate>Wed, 25 Mar 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 02 Oct 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/certificates/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>1st Place, Symphony 65</title>
+      <link>http://localhost:1313/certificates/symphony-65/</link>
+      <pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/certificates/symphony-65/</guid>
+      <description>1st place in Symphony 65, the solo/group singing competition at NH-65, the cultural fest of National Law University, Jodhpur.</description>
+    </item>
+    <item>
+      <title>2nd Place, Battle of Bands</title>
+      <link>http://localhost:1313/certificates/battle-of-bands/</link>
+      <pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/certificates/battle-of-bands/</guid>
+      <description>2nd place in Battle of Bands at NH-65, the cultural fest of National Law University, Jodhpur.</description>
+    </item>
     <item>
       <title>1st Place, Essay Writing Competition on Arbitration and Policy</title>
       <link>http://localhost:1313/certificates/kautilya-essay-competition/</link>
