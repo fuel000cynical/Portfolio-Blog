@@ -4,7 +4,7 @@ date: 2025-12-06
 summary: "Part 6 of the CGST Act: Important Sections series. The threshold for registration, persons exempt, compulsory registration regardless of turnover, and the fiction of distinct persons — including the cross-charge dispute and Aadhaar authentication."
 law_tags: ["cgst-series", "taxation"]
 status: "complete"
-draft: false
+draft: true
 ---
 
 ## Section 22: Persons Liable for Registration

@@ -4,7 +4,7 @@ date: 2025-12-05
 summary: "Part 5 of the CGST Act: Important Sections series. ITC on entry into the scheme, transfer of credit on a change in constitution, and paying back on exit — including the two-State transfer puzzle from Umicore and Alstom."
 law_tags: ["cgst-series", "taxation"]
 status: "complete"
-draft: false
+draft: true
 ---
 
 If Section 16 lays down the ordinary road to ITC, Section 18 deals with its detours. The ordinary rule is simple enough: a registered person takes credit invoice by invoice, as and when goods or services are received in the course or furtherance of business. Yet, a business does not always stand still in the position that this rule assumes. It may register for the first time while already holding stock, it may move into or out of the composition scheme, its supplies may turn from exempt to taxable or the other way round, it may be merged into another entity, or it may sell off a machine on which it has already claimed credit. In each of these situations, the ordinary rule either gives too little or takes back too little, and Section 18 steps in to correct it. The section thus deals with three questions,

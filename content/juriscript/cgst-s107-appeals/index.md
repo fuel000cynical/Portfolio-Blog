@@ -4,7 +4,7 @@ date: 2025-12-11
 summary: "Part 11 of the CGST Act: Important Sections series. The appellate structure — the gates of time and pre-deposit, what the Tribunal's arrival means for writ jurisdiction, and Section 132's graded punishments for tax fraud alongside the safeguards from Radhika Agarwal and Sunil Biyani."
 law_tags: ["cgst-series", "taxation"]
 status: "complete"
-draft: false
+draft: true
 ---
 
 ## Section 107: Appeals to Appellate Authority

@@ -4,7 +4,7 @@ date: 2025-12-08
 summary: "Part 8 of the CGST Act: Important Sections series. The department's power to audit registered persons — who may audit whom, the time limits, and the contested questions of dual administration and audit after cancellation of registration."
 law_tags: ["cgst-series", "taxation"]
 status: "complete"
-draft: false
+draft: true
 ---
 
 GST is, by design, a self-assessed tax. Under Section 59, every registered person assesses its own liability and declares it in its returns, and the Act then provides several ways in which that self-assessment may be checked: scrutiny of returns under Section 61, assessment of non-filers and unregistered persons under Sections 62 and 63, special audit by a Chartered Accountant or Cost Accountant under Section 66, and audit by the tax authorities themselves under Section 65. Of these, Section 65 is the most thorough, for it allows the department to look past the returns and into the books, records and documents behind them. The section answers three questions,

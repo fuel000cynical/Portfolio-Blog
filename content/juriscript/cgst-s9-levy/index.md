@@ -4,7 +4,7 @@ date: 2025-12-02
 summary: "Part 2 of the CGST Act: Important Sections series. The charging section of the Act, answering what is taxed, what is kept outside the levy, and who pays — including the reverse charge mechanism and its limits."
 law_tags: ["cgst-series", "taxation"]
 status: "complete"
-draft: false
+draft: true
 ---
 
 The section is the charging section of the CGST Act, for without it, the definition of supply under Section 7 would remain just that, a definition. Where Section 7 answers what is to be taxed, Section 9 answers the three questions that follow from it,

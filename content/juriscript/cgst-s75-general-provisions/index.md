@@ -4,7 +4,7 @@ date: 2025-12-10
 summary: "Part 10 of the CGST Act: Important Sections series. The rules of procedure in Chapter XV — the right to a hearing, what happens when a fraud charge fails, and when time runs out — including whether the denial of a hearing is fatal in itself."
 law_tags: ["cgst-series", "taxation"]
 status: "complete"
-draft: false
+draft: true
 ---
 
 If Sections 73, 74 and 74A tell the proper officer what to determine, Section 75 tells him how. It is a collection of general rules, and on a closer reading, its clauses fall into three groups, each of which answers a question of its own,

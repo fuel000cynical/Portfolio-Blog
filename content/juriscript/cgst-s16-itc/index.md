@@ -4,7 +4,7 @@ date: 2025-12-03
 summary: "Part 3 of the CGST Act: Important Sections series. The conditions for taking ITC — from holding a tax invoice to the supplier's actual payment — and what happens when those links lie outside the recipient's control."
 law_tags: ["cgst-series", "taxation"]
 status: "complete"
-draft: false
+draft: true
 ---
 
 In cases pertaining to GST, understanding of this section is not just a requirement, it's a need. Section 16 pertains to levy and collection of Input Tax Credit or ITC, making this quite a popular section in the statute's jurisprudence. To understand why, it is first important to understand what ITC is. ITC is, in its simplest sense, the tax a business has already paid on its purchases, which it is allowed to set off against the tax it must pay on its sales. Take a manufacturer who buys raw material worth ₹100, paying ₹18 as tax, and sells the finished product for ₹150, charging ₹27 as tax. Without ITC, the manufacturer would pay the entire ₹27 to the government, and the ₹18 paid on the raw material would be built into the cost of the product, to be taxed once again at the next stage. This is the "tax on tax", or cascading effect, that the erstwhile regime of excise, service tax, and VAT suffered from, and that GST was brought in to cure. With ITC, the manufacturer pays only ₹9, which is just the tax on the ₹50 of value it has added.

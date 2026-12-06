@@ -4,7 +4,7 @@ date: 2025-12-07
 summary: "Part 7 of the CGST Act: Important Sections series. When interest runs on belated returns, when it runs on wrongly availed credit, and the unresolved question of whether a deposit in the electronic cash ledger is payment of tax."
 law_tags: ["cgst-series", "taxation"]
 status: "complete"
-draft: false
+draft: true
 ---
 
 Interest under Section 50 is, at its core, compensation for time. Where tax that ought to have reached the Government on a certain date reaches it later, the Government is compensated for the period it was kept out of its money, and the courts have consistently described such interest as compensatory, and not penal, in nature. Yet, a provision that only asks how late the tax was has had to answer, under GST, a question that the older taxes never quite faced: when is tax "paid", when a registered person can discharge its liability through two different ledgers, one of credit and one of cash, and can fill the second long before it files the return that empties it? The section deals with three questions,

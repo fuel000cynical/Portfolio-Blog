@@ -4,7 +4,7 @@ date: 2025-12-04
 summary: "Part 4 of the CGST Act: Important Sections series. The section that takes ITC back — through apportionment where inputs serve mixed purposes, and through an outright block for motor vehicles, immovable property, CSR, and other listed items."
 law_tags: ["cgst-series", "taxation"]
 status: "complete"
-draft: false
+draft: true
 ---
 
 If Section 16 is the section that gives ITC, Section 17 is the section that takes it back. Where Section 16 lays down the conditions a registered person must fulfil before credit can be claimed, Section 17 lays down the cases in which, even after every condition is fulfilled, the credit is either cut down in proportion or refused altogether. The section thus works in two quite different ways, and it is perhaps best to take them one at a time. Two questions, both arising out of the blocked credits, are then taken up at the end of this part.

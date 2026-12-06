@@ -4,7 +4,7 @@ date: 2025-12-09
 summary: "Part 9 of the CGST Act: Important Sections series. The demand provisions — the ladder for honest errors under Section 73, the heavier hand of fraud under Section 74, the unified framework of Section 74A, and what Tata Steel required of a notice alleging fraud."
 law_tags: ["cgst-series", "taxation"]
 status: "complete"
-draft: false
+draft: true
 ---
 
 ## Section 73: Determination of Tax for Reasons Other than Fraud (Up to FY 2023-24)
