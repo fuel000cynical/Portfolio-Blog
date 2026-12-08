@@ -1,1 +1,41 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Cgst-Series on SG</title><link>https://www.guptasoham.com/law_tags/cgst-series/</link><description>Recent content in Cgst-Series on SG</description><generator>Hugo</generator><language>en-us</language><copyright>Soham Gupta ©</copyright><lastBuildDate>Tue, 02 Dec 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://www.guptasoham.com/law_tags/cgst-series/index.xml" rel="self" type="application/rss+xml"/><item><title>Section 9: Levy and Collection</title><link>https://www.guptasoham.com/juriscript/cgst-s9-levy/</link><pubDate>Tue, 02 Dec 2025 00:00:00 +0000</pubDate><guid>https://www.guptasoham.com/juriscript/cgst-s9-levy/</guid><description>The charging section of the Act, answering what is taxed, what is kept outside the levy, and who pays — including the reverse charge mechanism, the platform-as-supplier fiction, and whether a Council recommendation is a true condition precedent.</description></item><item><title>Section 7: Scope of Supply</title><link>https://www.guptasoham.com/juriscript/cgst-s7-supply/</link><pubDate>Mon, 01 Dec 2025 00:00:00 +0000</pubDate><guid>https://www.guptasoham.com/juriscript/cgst-s7-supply/</guid><description>The gateway section of the Act, dealing with what a supply is, what it excludes, and whether Parliament may stretch its constitutional meaning — including the corporate guarantee dispute and the club mutuality question now before the Supreme Court.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Cgst-Series on SG</title>
+    <link>http://localhost:1313/law_tags/cgst-series/</link>
+    <description>Recent content in Cgst-Series on SG</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <copyright>Soham Gupta ©</copyright>
+    <lastBuildDate>Thu, 11 Dec 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/law_tags/cgst-series/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Section 17: Apportionment of Credit and Blocked Credits</title>
+      <link>http://localhost:1313/juriscript/cgst-s17-blocked-credits/</link>
+      <pubDate>Thu, 11 Dec 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/juriscript/cgst-s17-blocked-credits/</guid>
+      <description>The section that takes ITC back — through apportionment where inputs serve mixed purposes, and through outright blocks for motor vehicles, immovable property and other listed items — including the Safari Retreats saga, the telecom towers cases, and the retrospective amendment of October 2025.</description>
+    </item>
+    <item>
+      <title>Section 16: Eligibility and Conditions for Taking Input Tax Credit</title>
+      <link>http://localhost:1313/juriscript/cgst-s16-itc/</link>
+      <pubDate>Wed, 10 Dec 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/juriscript/cgst-s16-itc/</guid>
+      <description>The gateway to input tax credit — from what ITC is and who may take it, to the conditions tied to the supplier&amp;rsquo;s own compliance, the time limit, and where the bona fide recipient still stands after Bhandari Scrap Traders.</description>
+    </item>
+    <item>
+      <title>Section 9: Levy and Collection</title>
+      <link>http://localhost:1313/juriscript/cgst-s9-levy/</link>
+      <pubDate>Wed, 10 Dec 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/juriscript/cgst-s9-levy/</guid>
+      <description>The charging section of the Act, answering what is taxed, what is kept outside the levy, and who pays — including the reverse charge mechanism, the platform-as-supplier fiction, and whether a Council recommendation is a true condition precedent.</description>
+    </item>
+    <item>
+      <title>Section 7: Scope of Supply</title>
+      <link>http://localhost:1313/juriscript/cgst-s7-supply/</link>
+      <pubDate>Mon, 08 Dec 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/juriscript/cgst-s7-supply/</guid>
+      <description>The gateway section of the Act, dealing with what a supply is, what it excludes, and whether Parliament may stretch its constitutional meaning — including the corporate guarantee dispute and the club mutuality question now before the Supreme Court.</description>
+    </item>
+  </channel>
+</rss>

@@ -1,1 +1,27 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Law_tags on SG</title><link>https://www.guptasoham.com/law_tags/</link><description>Recent content in Law_tags on SG</description><generator>Hugo</generator><language>en-us</language><copyright>Soham Gupta ©</copyright><lastBuildDate>Tue, 02 Dec 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://www.guptasoham.com/law_tags/index.xml" rel="self" type="application/rss+xml"/><item><title>Cgst-Series</title><link>https://www.guptasoham.com/law_tags/cgst-series/</link><pubDate>Tue, 02 Dec 2025 00:00:00 +0000</pubDate><guid>https://www.guptasoham.com/law_tags/cgst-series/</guid><description/></item><item><title>Taxation</title><link>https://www.guptasoham.com/law_tags/taxation/</link><pubDate>Tue, 02 Dec 2025 00:00:00 +0000</pubDate><guid>https://www.guptasoham.com/law_tags/taxation/</guid><description/></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Law_tags on SG</title>
+    <link>http://localhost:1313/law_tags/</link>
+    <description>Recent content in Law_tags on SG</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <copyright>Soham Gupta ©</copyright>
+    <lastBuildDate>Thu, 11 Dec 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/law_tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Cgst-Series</title>
+      <link>http://localhost:1313/law_tags/cgst-series/</link>
+      <pubDate>Thu, 11 Dec 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/law_tags/cgst-series/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Taxation</title>
+      <link>http://localhost:1313/law_tags/taxation/</link>
+      <pubDate>Thu, 11 Dec 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/law_tags/taxation/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>
