@@ -7,8 +7,15 @@
     <generator>Hugo</generator>
     <language>en-us</language>
     <copyright>Soham Gupta ©</copyright>
-    <lastBuildDate>Thu, 11 Dec 2025 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 12 Dec 2025 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/law_tags/cgst-series/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Section 18: Availability of Credit in Special Circumstances</title>
+      <link>http://localhost:1313/juriscript/cgst-s18-itc-special/</link>
+      <pubDate>Fri, 12 Dec 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/juriscript/cgst-s18-itc-special/</guid>
+      <description>The section that moves ITC through the changes in a business&amp;rsquo;s life — from opening stock on registration to the transfer of credit on amalgamation, and the payback when supplies turn exempt or assets are sold — including Umicore, Alstom, and the lapse question after the insurance exemption.</description>
+    </item>
     <item>
       <title>Section 17: Apportionment of Credit and Blocked Credits</title>
       <link>http://localhost:1313/juriscript/cgst-s17-blocked-credits/</link>
@@ -26,7 +33,7 @@
     <item>
       <title>Section 9: Levy and Collection</title>
       <link>http://localhost:1313/juriscript/cgst-s9-levy/</link>
-      <pubDate>Wed, 10 Dec 2025 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 09 Dec 2025 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/juriscript/cgst-s9-levy/</guid>
       <description>The charging section of the Act, answering what is taxed, what is kept outside the levy, and who pays — including the reverse charge mechanism, the platform-as-supplier fiction, and whether a Council recommendation is a true condition precedent.</description>
     </item>

@@ -1,6 +1,6 @@
 ---
 title: "Section 9: Levy and Collection"
-date: 2025-12-10
+date: 2025-12-09
 summary: "The charging section of the Act, answering what is taxed, what is kept outside the levy, and who pays — including the reverse charge mechanism, the platform-as-supplier fiction, and whether a Council recommendation is a true condition precedent."
 law_tags: ["cgst-series", "taxation"]
 status: "complete"
